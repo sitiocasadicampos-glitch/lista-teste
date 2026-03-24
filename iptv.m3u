@@ -1,0 +1,31 @@
+#EXTM3U
+
+#EXTINF:-1 group-title="Brasil | Notícias",CNN Brasil (YouTube)
+https://www.youtube.com/@cnnbrasil/live
+
+#EXTINF:-1 group-title="Brasil | TV Pública",TV Brasil
+https://tvbrasil.ebc.com.br/live/playlist.m3u8
+
+#EXTINF:-1 group-title="Brasil | Educação",Canal Futura
+https://player.futuraplay.org/live.m3u8
+
+#EXTINF:-1 group-title="Brasil | Cultura",TV Cultura
+https://streaming.cultura.sp.gov.br/live/tvcultura.m3u8
+
+#EXTINF:-1 group-title="Internacional | Notícias",France 24 (English)
+https://static.france24.com/live/F24_EN_LO_HLS/live_web.m3u8
+
+#EXTINF:-1 group-title="Internacional | Notícias",Al Jazeera English
+https://live-hls-web-aje.getaj.net/AJE/index.m3u8
+
+#EXTINF:-1 group-title="Internacional | Geral",NASA TV
+https://ntv1.akamaized.net/hls/live/2038341/NASA-TV/master.m3u8
+
+#EXTINF:-1 group-title="Internacional | Geral",Bloomberg TV
+https://bloomberg-bloomberg-1-br.samsung.wurl.tv/playlist.m3u8
+
+#EXTINF:-1 group-title="Entretenimento | FAST",Pluto TV Filmes Ação
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/5f4d863b98b41000076c5e20/master.m3u8
+
+#EXTINF:-1 group-title="Entretenimento | FAST",Pluto TV Comedy
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/5f4d85f0eb979c0007c8b2d8/master.m3u8
